@@ -1,0 +1,64 @@
+//1. Objeto literal
+
+const autoPrincipal = {
+  marca: "Toyota",
+  modelo: "Corolla",
+  ruedas: 4,
+
+  arrancar: function () {
+    console.log(`${this.marca}: Arrancó`);
+  },
+
+  frenar: function () {
+    console.log(`${this.marca}: Frenó`);
+  },
+};
+
+console.log("Antes de modificar:");
+console.log(autoPrincipal);
+
+// 2. Modificar propiedad
+autoPrincipal.marca = "Honda";
+
+console.log("Después de modificar:");
+console.log(autoPrincipal);
+
+// 3. Funcion constructora
+
+function Auto(a, b, c, d) {
+  this.marca = a;
+  this.modelo = b;
+  this.ruedas = c;
+  this.year = d;
+
+  this.arrancar = function () {
+    console.log(`${this.marca}: Arrancó`);
+  };
+
+  this.frenar = function () {
+    console.log(`${this.marca}: Frenó`);
+  };
+}
+
+// 4. Objetos con new
+
+const auto1 = new Auto("Toyota", "Corolla", 4, 2025);
+const auto2 = new Auto("Honda", "Civic", 4, 2023);
+const auto3 = new Auto("Ford", "Mustang", 4, 2024);
+
+// 5. Arreglo de autos
+
+const autos = [auto1, auto2, auto3];
+
+// 6. Ejecutar metodos
+
+auto1.arrancar();
+auto1.frenar();
+
+auto2.arrancar();
+auto2.frenar();
+
+// 7. Mostrar arreglo
+
+console.log("Lista de autos:");
+console.log(autos);
